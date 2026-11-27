@@ -30,7 +30,7 @@ export const personal = {
     label: 'Software Developer',
     heading: 'Building scalable software, intelligent products, and data-driven experiences.',
     summary:
-      'Software Developer with 1.5+ years of experience building full-stack applications, analytics platforms, AI-powered products, dashboards, and backend services using Java, Spring Boot, React, TypeScript, and PostgreSQL.',
+      'Full-stack Software Developer with 2+ years of experience building analytics dashboards, AI-integrated platforms, and microservices backends using Java, Spring Boot, React, and PostgreSQL.',
   },
 }
 
@@ -56,12 +56,12 @@ export const sectionOrder = [
 ] as const
 
 export const aboutIntro =
-  'Software Developer with experience across backend engineering, full-stack development, analytics dashboards, AI-powered platforms, REST APIs, database-driven applications, and web and mobile applications.'
+  'Software Developer with experience across analytics dashboards, AI-integrated platforms, microservices backends, REST APIs, authentication and role-based access, real-time systems, and web and mobile applications.'
 
 export const aboutCards = [
   {
     title: 'Backend Engineering',
-    text: 'Spring Boot services, REST APIs, Hibernate, and database-driven workflows for product and employee systems.',
+    text: 'Spring Boot services, REST APIs, microservices, Hibernate, and PostgreSQL-backed workflows.',
   },
   {
     title: 'Analytics & Data',
@@ -80,7 +80,7 @@ export const aboutCards = [
 export const education = {
   degree: 'Bachelor of Engineering in Computer Science',
   school: 'Chitkara University, Rajpura',
-  period: '2021 – 2025',
+  period: 'August 2021 – June 2025',
   cgpa: '9.9',
 } as const satisfies Education
 
@@ -93,32 +93,29 @@ export const experience = [
     projects: [
       {
         name: 'Opsera',
-        summary: 'Analytics dashboards, sprint and TFVC insights, and DevEx workflows.',
+        summary: 'Analytics dashboards, sprint velocity, and TFVC insights.',
         details: [
-          'Developed an end-to-end SnapLogic Analytics Dashboard with 4 analytical views, 15+ interactive charts and KPIs, multi-dimensional filtering, and Combo Dashboard integration.',
-          'Built Issue Source analytics for Sprint Velocity with Ticket Count, Story Points, and Capacity Utilization KPIs, including Scrum Team-level visualizations and hierarchical Jira insights.',
-          'Implemented TFVC Insights end-to-end, including backend SQL metrics, dashboard APIs, KPI integration, and frontend visualizations for changeset trends, contributor activity, and recent changesets.',
-          'Enhanced DevEx analytics and notification workflows with feature-flagged capabilities, configurable file exclusions, and filters across projects, products, organizations, merge commits, and bot commits.',
+          'Engineered an end-to-end SnapLogic Analytics Dashboard with 4 analytical views, 15+ interactive charts and KPIs, multi-dimensional filtering, and Combo Dashboard integration.',
+          'Created Sprint Velocity analytics on Jira Issue Source data — Ticket Count, Story Points, and Capacity Utilization — with Scrum team-level visualizations and hierarchical insights.',
+          'Delivered TFVC Insights end-to-end: backend SQL metrics, REST APIs, KPI integration, and frontend visualizations for changeset trends and contributor activity.',
         ],
       },
       {
         name: 'Rate My Lab',
-        summary: 'Admin portal, configurable scoring engine, and Flutter registration workflow.',
+        summary: 'Admin portal for livestock lab ratings, a configurable scoring engine, and Flutter registration.',
         details: [
-          'Developed the Admin Portal with dashboard, questionnaire, reports, authentication, RBAC, and geo-based access control.',
-          'Built a configurable questionnaire and scoring engine supporting 15+ answer types, nested questions, conditional logic, dynamic validation, weighted scoring, and evidence rules.',
-          'Developed the Flutter mobile registration workflow with multi-step signup, API integration, validation, state management, dependency injection, and routing.',
+          'Developed the Admin Portal for central and state-level admins across India to design multi-section questionnaires that rate district-level livestock labs, with dashboards, reports, authentication, 3-tier RBAC (central, state, and district), and geo-based access control.',
+          'Designed a configurable scoring engine supporting 15+ answer types, nested questions, conditional logic, and weighted scoring. Lab responses were evaluated via AI-driven prompts to generate objective, consistent lab ratings.',
+          'Implemented the Flutter mobile registration workflow with multi-step signup, API integration, validation, and state management.',
         ],
       },
       {
         name: 'Allydin',
-        summary: 'Multi-tenant AI chatbot platform with evaluation, media, and authentication.',
+        summary: 'Multi-tenant AI chatbot (Genie) with evaluation, streaming chat, and media viewing.',
         details: [
-          'Developed a multi-tenant AI chatbot platform with tenant-specific configurations, feature flags, and reusable components.',
-          'Developed an Evaluation Dashboard for AI model performance analysis with charts, evaluation metrics, run comparisons, API integration, and multi-step dataset/Q&A workflows.',
-          'Built a reusable Media Viewer supporting PDF, audio, and video with zoom, thumbnails, deep linking, responsive rendering, secure presigned URLs, and download support across multiple portals.',
-          'Implemented real-time streaming chat and embeddable chatbot integration.',
-          'Implemented Keycloak-based authentication with subscription management, usage limits, and customer-specific theming.',
+          'Implemented a multi-tenant AI chatbot platform (Genie) with tenant-specific configurations and feature flags, and delivered features for Dasra, the product’s first client.',
+          'Launched an Evaluation Dashboard that lets users train Genie on a file library and visualize accuracy, toxicity, and other performance metrics through charts and run comparisons.',
+          'Integrated real-time streaming chat over WebSockets with Keycloak-based authentication, and shipped a reusable Media Viewer for PDF, audio, and video with zoom, deep linking, and secure presigned URLs.',
         ],
       },
     ],
@@ -131,11 +128,9 @@ export const experience = [
     projects: [
       {
         name: 'Beesheets',
-        summary: 'Backend features for appraisal, leave, and work-from-home management.',
+        summary: 'Microservices employee system for attendance, time tracking, appraisal, leave, and WFH.',
         details: [
-          'Contributed to the employee management system.',
-          'Developed backend features for appraisal, leave, and WFH management.',
-          'Worked with Spring Boot, Hibernate, and PostgreSQL.',
+          'Contributed backend features for Beesheets, a microservices-based employee management system with 10+ services, used by 300+ employees, delivering biometric attendance, time tracking, project mapping, appraisal, leave, and WFH workflows with Spring Boot, Hibernate, and PostgreSQL.',
         ],
       },
     ],
@@ -148,7 +143,7 @@ export const projects = [
     title: 'NutriTrack',
     subtitle: 'AI-Powered Nutrition & Meal Planning Platform',
     description:
-      'An AI-powered nutrition and meal-planning platform focused on personalized meal plans, photo-based calorie estimation, progress tracking, subscriptions, and administrative management.',
+      'An AI-powered nutrition platform with personalized meal plans, photo-based calorie estimation, progress tracking, subscription management, and an admin dashboard.',
     technologies: ['React', 'OpenAI', 'Razorpay', 'Tailwind CSS'],
     features: [
       'Personalized meal planning',
@@ -179,6 +174,39 @@ export const projects = [
     demo: 'https://tripwise-three.vercel.app/',
     visual: 'tripwise',
   },
+  {
+    slug: 'supportflow',
+    title: 'SupportFlow',
+    subtitle: 'Support Ticket Management System',
+    description:
+      'A full-stack support ticket management application built to streamline issue tracking and team collaboration. Users can create, manage, and track support requests, while administrators oversee ticket queues, manage priorities, assign or reassign tickets, and control workspace users.',
+    technologies: [
+      'React',
+      'Vite',
+      'Tailwind CSS',
+      'Node.js',
+      'Express',
+      'PostgreSQL',
+      'Axios',
+      'Zod',
+      'JWT',
+      'bcrypt',
+    ],
+    features: [
+      'JWT-based authentication and role-based access control',
+      'Ticket creation, tracking, editing, and management',
+      'Ticket assignment and reassignment',
+      'Comments and ticket activity history',
+      'Admin dashboard with ticket statistics',
+      'User and role management',
+      'Kanban board and list views',
+      'Search, filtering, sorting, and pagination',
+      'Priority and status management',
+      'Light and dark themes',
+    ],
+    demo: 'https://supportflow-ticket-management-system.netlify.app/app',
+    visual: 'supportflow',
+  },
 ] as const satisfies readonly Project[]
 
 export const skillFilters = ['All', 'Languages', 'Backend', 'Frontend', 'Database', 'Tools'] as const
@@ -190,19 +218,19 @@ export const skillGroups = [
     id: 'languages',
     tab: 'Languages',
     label: 'Languages',
-    items: ['Java', 'TypeScript', 'JavaScript', 'C++', 'SQL'],
+    items: ['Java', 'TypeScript', 'JavaScript', 'SQL', 'Python'],
   },
   {
     id: 'backend',
     tab: 'Backend',
     label: 'Backend',
-    items: ['Spring Boot', 'Hibernate', 'JPA', 'Node.js', 'REST APIs'],
+    items: ['Spring Boot', 'Spring Security', 'Hibernate', 'JPA', 'Node.js', 'REST APIs', 'Microservices', 'WebSockets'],
   },
   {
     id: 'frontend',
     tab: 'Frontend',
     label: 'Frontend',
-    items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
+    items: ['React', 'Redux', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
   },
   {
     id: 'database',
@@ -214,7 +242,7 @@ export const skillGroups = [
     id: 'tools',
     tab: 'Tools',
     label: 'Tools & Technologies',
-    items: ['Git', 'Docker', 'Keycloak', 'SonarQube', 'Flutter'],
+    items: ['Git', 'Docker', 'Keycloak', 'SonarQube', 'Flutter', 'Jira', 'Cursor', 'Claude Code', 'GitHub Copilot'],
   },
 ] as const satisfies readonly SkillGroup[]
 
@@ -235,7 +263,7 @@ export const focusItems = [
   {
     index: '01',
     title: 'Backend Systems',
-    text: 'REST APIs, Spring Boot services, database-driven applications and backend workflows.',
+    text: 'REST APIs, Spring Boot services, microservices, and database-driven applications.',
   },
   {
     index: '02',
@@ -265,7 +293,7 @@ export const architectureSteps = [
   },
   {
     title: 'Business Logic',
-    text: 'Spring Boot services with Hibernate / JPA.',
+    text: 'Spring Boot services with Hibernate / JPA, including microservices and WebSockets.',
   },
   {
     title: 'Database / External Services',
@@ -281,6 +309,7 @@ export const architectureTechnologies = [
   'PostgreSQL',
   'MongoDB',
   'REST APIs',
+  'WebSockets',
   'Keycloak',
 ] as const
 
@@ -308,7 +337,7 @@ export const timeline = [
   {
     id: 'present',
     year: 'Present',
-    text: 'Working across analytics, AI platforms, full-stack applications, dashboards and backend systems',
+    text: 'Working across analytics, AI platforms, full-stack applications, dashboards, and microservices backends',
   },
 ] as const satisfies readonly TimelineItem[]
 

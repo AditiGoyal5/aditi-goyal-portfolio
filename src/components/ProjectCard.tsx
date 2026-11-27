@@ -52,6 +52,43 @@ function NutriTrackPreview() {
   )
 }
 
+function SupportFlowPreview() {
+  const columns = [
+    { title: 'Queue', tickets: ['Ticket', 'Priority'] },
+    { title: 'Assigned', tickets: ['Assignee'] },
+    { title: 'Status', tickets: ['Comment'] },
+  ]
+  return (
+    <div className="flex h-full min-h-[280px] flex-col bg-raised p-4 sm:p-6" aria-hidden="true">
+      <p className="font-mono text-[10px] tracking-[0.16em] text-faint uppercase">Interface preview</p>
+      <div className="mt-3 flex flex-1 flex-col overflow-hidden rounded-lg border border-line bg-card">
+        <div className="flex items-center justify-between border-b border-line px-3 py-2">
+          <span className="text-xs font-medium text-ink">SupportFlow</span>
+          <div className="flex gap-1">
+            <span className="rounded-md bg-accent-soft px-2 py-0.5 text-[10px] text-ink">Board</span>
+            <span className="rounded-md px-2 py-0.5 text-[10px] text-faint">List</span>
+          </div>
+        </div>
+        <div className="grid flex-1 grid-cols-3 gap-2 p-3">
+          {columns.map((column) => (
+            <div key={column.title} className="min-w-0">
+              <p className="text-[10px] font-medium text-ink">{column.title}</p>
+              <ul className="mt-2 space-y-1.5">
+                {column.tickets.map((ticket) => (
+                  <li key={ticket} className="truncate rounded-md border border-line px-1.5 py-1.5 text-[10px] text-muted">
+                    {ticket}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <p className="border-t border-line px-3 py-2 font-mono text-[10px] text-faint">JWT · PostgreSQL</p>
+      </div>
+    </div>
+  )
+}
+
 function TripWisePreview() {
   const stops = [
     { label: 'Stay', width: 'w-4/5' },
@@ -104,7 +141,13 @@ export function ProjectCard({ project, reverse = false }: { project: Project; re
     >
       <div className="grid lg:grid-cols-2">
         <div className={cn('border-b border-line lg:border-b-0', reverse ? 'lg:order-2 lg:border-l' : 'lg:border-r')}>
-          {project.visual === 'nutritrack' ? <NutriTrackPreview /> : <TripWisePreview />}
+          {project.visual === 'nutritrack' ? (
+            <NutriTrackPreview />
+          ) : project.visual === 'tripwise' ? (
+            <TripWisePreview />
+          ) : (
+            <SupportFlowPreview />
+          )}
         </div>
         <div className="flex flex-col p-6 sm:p-8">
           <p className="text-sm text-accent">{project.subtitle}</p>

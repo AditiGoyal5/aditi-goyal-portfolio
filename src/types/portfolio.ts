@@ -24,7 +24,7 @@ export type ExperienceRole = {
   projects: readonly ExperienceProject[]
 }
 
-export type ProjectVisual = 'nutritrack' | 'tripwise'
+export type ProjectVisual = 'nutritrack' | 'tripwise' | 'supportflow'
 
 export type Project = {
   slug: string
